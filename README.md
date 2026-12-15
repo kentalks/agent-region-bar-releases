@@ -1,2 +1,2 @@
-# -agent-region-bar-releases
+# agent-region-bar-releases
 public releases
